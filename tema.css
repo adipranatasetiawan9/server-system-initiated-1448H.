@@ -714,3 +714,10 @@ body.offline .kt svg{opacity:.45}
 .ik-otak3 .sinyal{stroke-dasharray:4 9;animation:alirArc 1.3s linear infinite}
 .lentera.i3d{filter:drop-shadow(0 0 6px #ffb347) drop-shadow(0 0 12px rgba(255,170,40,.5)) drop-shadow(0 2px 2px rgba(0,0,0,.5))}
 @media (prefers-reduced-motion:reduce){.spk,.bulan3,.ik-bumi3 .benua{animation:none!important}}
+
+
+/* ===== v4: bumi realistis ===== */
+.ik-bumi4{position:relative;filter:drop-shadow(0 0 3px var(--a)) drop-shadow(0 2px 2px rgba(0,0,0,.5))}
+.bumi-cincin{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible}
+.bumi-kanvas{position:absolute;left:0;top:0;width:100%;height:100%}
+body.offline .kt .bumi-kanvas{opacity:.5}
